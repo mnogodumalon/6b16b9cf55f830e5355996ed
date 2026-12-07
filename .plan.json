@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "language": "de",
+  "understanding": {
+    "summary": "Die Anwendung verwaltet Testeinträge: Jeder Eintrag hat Titel, Beschreibung, Kategorie, Priorität, Status, Termin, Angaben zum Tester, Ergebnis mit Bemerkungen, ein Kennzeichen für nötige Wiederholung und einen Screenshot als Nachweis. Der Wunsch „test“ nennt keine weiteren Anforderungen, deshalb gibt es keine eigenen Abläufe oder öffentlichen Seiten. Anlegen, Suchen, Bearbeiten und Exportieren übernimmt die Plattform; die Übersicht zeigt den Stand der Tests.",
+    "outside_users": [],
+    "roles": [
+      "Testverantwortliche",
+      "Tester"
+    ],
+    "main_tasks": [
+      "Testeinträge anlegen und pflegen",
+      "Teststatus verfolgen",
+      "Ergebnisse und Nachweise festhalten"
+    ],
+    "platform_roles": [
+      {
+        "persona": "Testverantwortliche",
+        "role": "administrator",
+        "apps": [
+          "testeintraege"
+        ]
+      },
+      {
+        "persona": "Tester",
+        "role": "standard",
+        "apps": [
+          "testeintraege"
+        ]
+      }
+    ],
+    "wish_kind": "plain",
+    "wish_signals": []
+  },
+  "flows": [],
+  "public_pages": [],
+  "tools": [],
+  "covered_by_platform": [
+    {
+      "wish": "Testeinträge anlegen, bearbeiten und löschen",
+      "feature": "record_form"
+    },
+    {
+      "wish": "Testeinträge suchen, sortieren und filtern",
+      "feature": "search_filter"
+    },
+    {
+      "wish": "Testeinträge nach Status oder Kategorie zählen",
+      "feature": "distribution_view"
+    },
+    {
+      "wish": "Liste der Testeinträge exportieren",
+      "feature": "csv_json_export"
+    }
+  ],
+  "ownership": {},
+  "dashboard": {
+    "focus": [
+      "Offene und in Bearbeitung befindliche Tests",
+      "Fehlgeschlagene Tests und Tests mit nötiger Wiederholung",
+      "Anstehende Termine"
+    ],
+    "hints": [
+      "Anzahl je Status zeigen",
+      "Hohe Priorität hervorheben"
+    ],
+    "views": [],
+    "writes": [
+      {
+        "entity": "testeintraege",
+        "fields": [
+          "status"
+        ],
+        "how": "inline",
+        "rule": ""
+      },
+      {
+        "entity": "testeintraege",
+        "fields": [
+          "wiederholung_noetig"
+        ],
+        "how": "button",
+        "rule": ""
+      }
+    ],
+    "wishes": []
+  }
+}

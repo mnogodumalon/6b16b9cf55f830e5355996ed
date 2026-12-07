@@ -1,0 +1,25 @@
+{
+  "pages": {
+    "en": {
+      "Alle Tests sind erledigt — gute Arbeit.": "All tests are done — great work.",
+      "Als Nächstes: {0} am {1}.": "Next up: {0} on {1}.",
+      "Anstehende Termine": "Upcoming due dates",
+      "Bestanden": "Passed",
+      "Hohe Priorität": "High priority",
+      "Hohe Priorität offen": "High priority open",
+      "Keine offenen Termine in Sicht.": "No open due dates in sight.",
+      "Lege deinen ersten Testeintrag an.": "Create your first test entry.",
+      "Neuer Test": "New test",
+      "Ohne Titel": "Untitled",
+      "Starten": "Start",
+      "Termin war": "Was due",
+      "Wiederholen": "Retry",
+      "Wiederholung nötig": "Retry required",
+      "{0} — Status geändert": "{0} — Status changed",
+      "{0} — der Termin ist verstrichen.": "{0} — the due date has passed.",
+      "Öffnen": "Open",
+      "überfällig": "overdue"
+    }
+  },
+  "v": 1
+}
